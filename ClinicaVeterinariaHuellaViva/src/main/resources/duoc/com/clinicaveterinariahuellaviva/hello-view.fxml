@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="duoc.com.clinicaveterinariahuellaviva.controller.HelloController">
+
+    <top>
+        <VBox spacing="8" alignment="CENTER" style="-fx-background-color: #DDF2E8;">
+            <padding>
+                <Insets top="20" bottom="20"/>
+            </padding>
+            <Label text="CLÍNICA VETERINARIA HUELLA VIVA"
+                   style="-fx-font-size: 23px; -fx-font-weight: bold;"/>
+            <Label text="Sistema de gestión de mascotas"
+                   style="-fx-font-size: 14px;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" alignment="CENTER">
+            <padding>
+                <Insets top="25" right="25" bottom="25" left="25"/>
+            </padding>
+
+            <Label text="Bienvenido/a"
+                   style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+            <Button text="Registrar mascota" prefWidth="220"/>
+            <Button text="Listar mascotas" prefWidth="220"/>
+            <Button text="Buscar mascota" prefWidth="220"/>
+            <Button text="Actualizar mascota" prefWidth="220"/>
+            <Button text="Eliminar mascota" prefWidth="220"/>
+        </VBox>
+    </center>
+
+    <bottom>
+        <Label text="Cuidamos a quienes hacen tu vida más feliz."
+               BorderPane.alignment="CENTER"
+               style="-fx-padding: 15; -fx-font-size: 12px;"/>
+    </bottom>
+
+</BorderPane>
